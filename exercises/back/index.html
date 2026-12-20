@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Active back training poster</title>
 <link rel="stylesheet" href="./vendor/google-fonts/fonts.css">
 <script src="./vendor/open-from-disk.js" data-key="4505bd62-4c20-4f3b-86d5-b8c600c9d50f" data-page="Main.dc.html" onerror="if(location.protocol==='file:')document.addEventListener('DOMContentLoaded',function(){document.body.textContent='This page needs the files beside it. Extract the whole .zip file first, then open the page from the extracted folder.'})"></script>
@@ -17,21 +18,45 @@
 <style>
 body{margin:0}
 a{color:#0F766E}a:hover{color:#115E59}
+img{max-width:100%;height:auto}
+.page{width:100%;max-width:1600px;margin:0 auto;min-height:100vh;padding:clamp(20px,4vw,64px) clamp(16px,4vw,64px) clamp(24px,3vw,48px);gap:clamp(24px,2.5vw,36px)}
+.hero{display:flex;gap:clamp(24px,3vw,48px);align-items:flex-end}
+.hero-title{font:700 clamp(42px,6vw,96px)/0.95 'Space Grotesk',sans-serif}
+.warmup{flex:0 0 min(560px,40%)}
+.section-title{font:700 clamp(26px,3vw,36px)/1.1 'Space Grotesk',sans-serif}
+.grid-ex{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.grid-tips{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;padding:24px 28px}
+.grid-habits{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}
+.grid-notes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px}
+@media (max-width:1280px){.grid-ex{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:1100px){
+.hero{flex-direction:column;align-items:stretch}
+.warmup{flex:none}
+.grid-tips{grid-template-columns:repeat(2,minmax(0,1fr))}
+.grid-habits{grid-template-columns:minmax(0,1fr);gap:28px}
+.grid-habits>div{max-width:720px}
+}
+@media (max-width:860px){.grid-ex{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}}
+@media (max-width:640px){
+.grid-ex,.grid-tips,.grid-notes{grid-template-columns:minmax(0,1fr)}
+.grid-tips{padding:20px;gap:16px}
+.grid-notes{gap:16px}
+}
 </style>
 </helmet>
-<div style="width: 1600px; min-height: 2480px; box-sizing: border-box; padding: 64px 64px 48px; background: #EEF2F0; font-family: Inter, sans-serif; color: #1F2A37; display: flex; flex-direction: column; gap: 36px">
-<div style="display: flex; gap: 48px; align-items: flex-end">
+<div class="page" style="box-sizing: border-box; background: #EEF2F0; font-family: Inter, sans-serif; color: #1F2A37; display: flex; flex-direction: column; gap: 36px">
+<div class="hero">
 <div style="flex: 1 1 0; display: flex; flex-direction: column; gap: 10px">
 <span style="font-size: 15px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #0F766E">Exercise programme for the lower back</span>
-<h1 style="margin: 0; font: 700 96px/0.95 'Space Grotesk', sans-serif; letter-spacing: -0.02em; color: #1F2A37">Active back training</h1>
+<h1 class="hero-title" style="margin: 0; letter-spacing: -0.02em; color: #1F2A37">Active back training</h1>
 <p style="margin: 6px 0 0; font-size: 18px; line-height: 1.5; color: #475569; max-width: 760px">Five minutes every day beats half an hour once a week. Repeat each exercise 2–3 times with about 15 s rest; hold tension for 5–10 s.</p>
 </div>
-<div style="flex: 0 0 560px; background: #1F2A37; color: #F8FAFC; border-radius: 16px; padding: 22px 26px; display: flex; flex-direction: column; gap: 8px">
+<div class="warmup" style="background: #1F2A37; color: #F8FAFC; border-radius: 16px; padding: 22px 26px; display: flex; flex-direction: column; gap: 8px">
 <span style="font: 700 20px/1.2 'Space Grotesk', sans-serif">Warm up first · 3–5 min</span>
 <p style="margin: 0; font-size: 15px; line-height: 1.5; color: #CBD5E1">Jog loosely on the spot, stretching your arms up to the ceiling. Circle your arms forwards and backwards, pull your knees up high and kick your heels to your bottom. Between each, breathe deeply and shake out arms and legs.</p>
 </div>
 </div>
-<div style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px">
+<div class="grid-ex">
 <div style="background: #FFFFFF; border-radius: 14px; padding: 18px 20px 20px; display: flex; flex-direction: column; gap: 10px">
 <div style="display: flex; align-items: center; gap: 12px"><span style="flex: none; width: 36px; height: 36px; border-radius: 18px; background: #0F766E; color: #FFFFFF; font: 700 18px/36px 'Space Grotesk', sans-serif; text-align: center">1</span><div style="display: flex; flex-direction: column"><span style="font: 700 20px/1.15 'Space Grotesk', sans-serif; color: #1F2A37">Relax against the wall</span><span style="font-size: 12px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #64748B">On your back</span></div></div>
 <img src="./assets/f701b646657d2f64dc52982e6d7911f7.jpg" alt="Exercise 1" style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block; border-radius: 10px">
@@ -94,15 +119,15 @@ a{color:#0F766E}a:hover{color:#115E59}
 <p style="margin: 0; font-size: 14px; line-height: 1.45; color: #0F766E"><b>Goal:</b> Mobilise the spine, stretch and strengthen the trunk.</p>
 </div>
 </div>
-<div style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; background: #FFFFFF; border-radius: 16px; padding: 24px 28px">
+<div class="grid-tips" style="background: #FFFFFF; border-radius: 16px">
 <div style="display: flex; flex-direction: column; gap: 6px"><span style="font: 700 18px/1.2 'Space Grotesk', sans-serif">Never through pain</span><p style="margin: 0; font-size: 14px; line-height: 1.45; color: #334155">Slight muscle soreness is harmless. If pain gets worse, stop and see a doctor. Avoid big movements in damaged segments.</p></div>
 <div style="display: flex; flex-direction: column; gap: 6px"><span style="font: 700 18px/1.2 'Space Grotesk', sans-serif">Keep breathing</span><p style="margin: 0; font-size: 14px; line-height: 1.45; color: #334155">Don’t hold your breath or strain. Breathe evenly throughout every exercise.</p></div>
 <div style="display: flex; flex-direction: column; gap: 6px"><span style="font: 700 18px/1.2 'Space Grotesk', sans-serif">Find the right dose</span><p style="margin: 0; font-size: 14px; line-height: 1.45; color: #334155">Too little does nothing, too much does harm. Don’t lose heart: results often take a while.</p></div>
 <div style="display: flex; flex-direction: column; gap: 6px"><span style="font: 700 18px/1.2 'Space Grotesk', sans-serif">No hollow back</span><p style="margin: 0; font-size: 14px; line-height: 1.45; color: #334155">In the exercises lying on your stomach, keep stomach and buttocks tight and don’t arch your lower back.</p></div>
 </div>
 <div style="display: flex; flex-direction: column; gap: 18px">
-<span style="font: 700 36px/1.1 'Space Grotesk', sans-serif; color: #1F2A37">Back-friendly everyday habits</span>
-<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px">
+<span class="section-title" style="color: #1F2A37">Back-friendly everyday habits</span>
+<div class="grid-habits">
 <div style="display: flex; flex-direction: column; gap: 10px">
 <span style="font: 700 20px/1.2 'Space Grotesk', sans-serif; color: #1F2A37">Standing work</span>
 <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px">
@@ -126,7 +151,7 @@ a{color:#0F766E}a:hover{color:#115E59}
 <p style="margin: 0; font-size: 14px; line-height: 1.45; color: #334155">Firm slatted base with a soft mattress on top, so your body is supported evenly. One small, flat pillow, not a pile that props you half-upright.</p>
 </div>
 </div>
-<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px">
+<div class="grid-notes">
 <p style="margin: 0; font-size: 14px; line-height: 1.45; color: #334155"><b style="color: #1F2A37">Housework:</b> stand upright and rest one foot up, alternating. Use a long vacuum tube; squat or kneel to reach under furniture. Don’t work bent over for long.</p>
 <p style="margin: 0; font-size: 14px; line-height: 1.45; color: #334155"><b style="color: #1F2A37">Shoes:</b> prefer soft soles that cushion the spine and joints. Avoid high heels: the higher the heel, the more strain on the lower back.</p>
 </div>
